@@ -4,8 +4,8 @@ title: "System Analyst (Robotic Algorithms and Controls) Intern -- Intuitive Sur
 summary: "Worked on fault diagnostics for motors in haptics of surgeon side console of the newly released da Vinci 5 robot, resulting in a new invention disclosure"
 image: "/assets/intuitive/Intuitive-Da-Vinci-5-surgeon-console-close-up-768x499.jpg"  # Add a relevant image if available
 permalink: /projects/intuitive-internship/
-start_date: 2024-06-2  # Start month & year
-end_date: 2024-08-22  # End month & year
+start_date: 2025-06-2  # Start month & year
+end_date: 2025-08-22  # End month & year
 location: Sunnyvale, California
 ---
 
