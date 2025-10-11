@@ -4,20 +4,31 @@
 
 layout: home
 ---
-I am Sesha N. Charla, a PhD candidate in Mechanical Engineering at Purdue University specializing in estimation theory, adaptive robust control, and fault diagnosis for nonlinear systems under uncertainty. My research bridges theoretical advances in control and estimation with practical engineering applications across aerospace, automotive, and medical robotics.
+I am Sesha, Ph.D. candidate in Mechanical Engineering at Purdue University, specializing in estimation theory, nonlinear
+adaptive robust control, and fault diagnosis for nonlinear systems under bounded uncertainty. My thesis focus is on
+developing sensing methodologies and algorithms for fault detection in diesel engine aftertreatment systems under sensor
+and modelling uncertainties.
 
-I have contributed to a range of projects in industry, including:
+My experience includes work across diverse academic and industrial applications including Spacecraft Thermal
+Instrumentation and Control, Electromagnetic Levitation, Motor Controls (DC, PMSM), Medical Robotics, Chemical Process
+Control, Embedded Systems, HIL and SIL testing.
 
+### Expertise:
 
-- Intuitive Surgical (Medical robotics): Developed and validated fault diagnostics for motor haptics, leading to a new invention disclosure and sensor specification improvements.
+- Advanced Control design (Classical, Modern, Nonlinear, Robust, and Adaptive)
 
-- Virgin Hyperloop (Transportation): Designed supervisory control strategies to improve electromagnetic engine efficiency and stability.
+- Rigid body kinematics and dynamics
 
-- Industrial automation (SC Solutions, USDA project): Built computer vision-based estimation models for food processing systems.
+- Transport Systems (Thermal, Fluid, and Reacting Flows) modelling for control and estimation
 
-- ISRO: Led thermal control instrumentation for multiple satellites, including Chandrayaan-2 orbiter, lander, and rover.
+- Modelling, estimation and control for motor drive systems
 
+- Sensor modeling and Fault Diagnostics
 
-My ongoing research explores fault diagnostics in diesel engine aftertreatment systems.
+- State estimation and Adaptive Filtering (Kalman filters, Observers, Set Membership Filtering)
 
-I am passionate about creating reliable, adaptive, and safe systems through advanced estimation and control techniques, and I look forward to contributing these skills to solving real-world problems in industry.
+- System Identification (Parametric, Non-parametric, Recursive, and Set Membership Methods)
+
+- Embedded systems programming and real-time implementation (C, C++ for STM32 and LabView, C++ for NI-MyRIO)
+
+- Software development: Python, C, C++, Git, Matlab and Simulink
