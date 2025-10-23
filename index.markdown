@@ -23,9 +23,11 @@ Control, Embedded Systems, HIL and SIL testing.
 
 - Modelling, estimation and control for motor drive systems
 
-- Sensor modeling and Fault Diagnostics
+- Sensor modeling and Fault Diagnostics (Statistical Signal Processing and Detection Theory)
 
-- State estimation and Adaptive Filtering (Kalman filters, Observers, Set Membership Filtering)
+- Convex Optimization (Linear Matrix Inequalities, Disciplined Convex Programming, Ellipsoidal and Interior Point Methods)
+
+- State estimation and Adaptive Filtering (Kalman filter, Set Membership Filtering)
 
 - System Identification (Parametric, Non-parametric, Recursive, and Set Membership Methods)
 
