@@ -4,13 +4,17 @@
 
 layout: home
 ---
-I am Sesha, Ph.D. candidate in Mechanical Engineering at Purdue University, specializing in estimation theory, nonlinear
-adaptive robust control, and fault diagnosis for nonlinear systems under bounded uncertainty. My thesis focus is on
-developing sensing methodologies and algorithms for fault detection in diesel engine aftertreatment systems under sensor
-and modelling uncertainties.
+I am Sesha a System Analyst (Robotics and Control) at Intuitive Surgial focused
+on new feature developement for endoluminal robotic systems. I have a  Ph.D in
+Mechanical Engineering at Purdue University, specializing in estimation theory,
+nonlinear adaptive robust control, and fault diagnosis for nonlinear systems
+under bounded uncertainty. My thesis focus is on developing sensing
+methodologies and algorithms for fault detection in diesel engine
+aftertreatment systems under sensor and modelling uncertainties.
 
-My experience includes work across diverse academic and industrial applications including Spacecraft Thermal
-Instrumentation and Control, Electromagnetic Levitation, Motor Controls (DC, PMSM), Medical Robotics, Chemical Process
+My experience includes work across diverse academic and industrial applications
+including Spacecraft Thermal Instrumentation and Control, Electromagnetic
+Levitation, Motor Controls (DC, PMSM), Medical Robotics, Chemical Process
 Control, Embedded Systems, HIL and SIL testing.
 
 ### Expertise:
