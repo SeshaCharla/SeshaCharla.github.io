@@ -21,7 +21,7 @@ Control, Embedded Systems, HIL and SIL testing.
 
 - Transport Systems (Thermal, Fluid, and Reacting Flows) modelling for control and estimation
 
-- Modelling, estimation and control for motor drive systems
+- Modelling, estimation and control (FOC, DTC) for motor drive systems
 
 - Sensor modeling and Fault Diagnostics (Statistical Signal Processing and Detection Theory)
 
