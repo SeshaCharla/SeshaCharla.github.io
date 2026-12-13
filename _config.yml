@@ -18,14 +18,26 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Sesha Charla
-email: scharla@purdue.edu
-description: >- # this means to ignore newlines until "baseurl:"
-  Welcome to my personal website showcasing my projects and professional experience.
+title: Sesha N. Charla
+role: "Robotic Algorithms & Controls Engineer · Intuitive Surgical · PhD, Purdue University"
+email: seshasaicharla@gmail.com
+location: "Sunnyvale, CA"
+description: >-
+  Portfolio of Sesha N. Charla — System Analyst (Robotic Algorithms and Controls)
+  at Intuitive Surgical and Ph.D. in Mechanical Engineering from Purdue University.
+  Specializing in nonlinear adaptive robust control, system identification, convex
+  optimization, estimation theory, and fault diagnostics.
 baseurl: ""  # the subpath of your site, e.g. /blog
 url: "https://seshacharla.github.io" # the base hostname & protocol for your site, e.g. http://example.com
-github_username:  SeshaCharla
+github_username: SeshaCharla
 linkedin_username: scharla
+scholar_url: "https://scholar.google.com/citations?user=JfJxAvcAAAAJ"
+
+# Navigation order
+header_pages:
+  - _pages/projects.markdown
+  - _pages/research.markdown
+  - _pages/resume.markdown
 
 # Build settings
 theme: minima

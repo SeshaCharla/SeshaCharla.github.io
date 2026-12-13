@@ -1,30 +1,33 @@
 ---
 layout: page
-title: "Motion Control Engineer - Virgin Hyperloop (Internship)"
-summary: "Developed and optimized supervisory control strategies to enhance the efficiency and stability of electromagnetic levitation and guidance systems for Virgin Hyperloop’s Cargo Pilot Project. Designed robust control architectures, analyzed system dynamics, and implemented force-balancing techniques to improve performance across bogie assemblies."
-image: "/assets/hyperloop/hyperloop.png"  # Add a relevant image if available
+order: 3
+title: "Motion Control Engineer — Virgin Hyperloop (Internship)"
+summary: "Designed supervisory control to minimize bogie force mismatch and synthesized a MIMO guidance bogie model to verify robust stability for Virgin Hyperloop’s Cargo Pilot Project."
+image: "/assets/hyperloop/hyperloop.png"
 permalink: /projects/motion-control-internship/
-start_date: 2022-06-8  # Start month & year
-end_date: 2022-08-15  # End month & year
+start_date: 2022-06-08
+end_date: 2022-08-15
 location: Los Angeles, California
 ---
 
-**Duration:** {{ page.start_date | date: "%B %Y" }} – {{ page.end_date | date: "%B %Y" }}
-
-**Location:** {{ page.location }}
-
 ## Overview and Contributions
-Worked on the Cargo Pilot Project, focusing on levitation and guidance control. My contributions included:
-- Designing a supervisory control strategy to minimize force mismatches across bogies.
+Worked on the Cargo Pilot Project, focusing on electromagnetic levitation and guidance control. My contributions included:
+- Designing a supervisory control strategy to minimize force mismatches across bogie assemblies.
 - Refining the electromagnetic engine control architecture using MATLAB/Simulink and demonstrating limitations of linear control strategies for the EM engine control system.
-- Developing a MIMO model for the guidance bogie engine assembly and analyzing its robust stability with respect to the mechanical suspension parameters.
+- Developing a MIMO model for the guidance bogie engine assembly and analyzing its robust stability with respect to mechanical suspension parameters.
 
-## Full Presentation
-<iframe src="/assets/hyperloop/MotionControlInternFinalPresentation_Sesha.pdf" width="100%" height="600px"></iframe>
+## Final Presentation
+<div class="pdf-toolbar">
+  <a class="btn btn-primary" href="/assets/hyperloop/MotionControlInternFinalPresentation_Sesha.pdf" download>Download Presentation (PDF)</a>
+  <a class="btn btn-secondary" href="/assets/hyperloop/MotionControlInternFinalPresentation_Sesha.pdf" target="_blank" rel="noopener noreferrer">Open in New Tab &nearr;</a>
+</div>
+<div class="pdf-frame-wrap">
+  <iframe src="/assets/hyperloop/MotionControlInternFinalPresentation_Sesha.pdf" title="Virgin Hyperloop Motion Control Internship Presentation"></iframe>
+</div>
 
 ## Skills and Experience
 - MATLAB/Simulink (Data Dictionaries)
-- Using look-up tables and curve fitting to approximate highly nonlinear dynamics under restrictive state and frequency constraints.
+- Approximating highly nonlinear dynamics via look-up tables and curve fitting under restrictive state and frequency constraints
 - Linear Robust Control and MIMO systems analysis
 - Electromagnetic Levitation Systems
-- FOC control of PMSM (phase angle estimation problem)
+- FOC control of PMSM (phase angle estimation)

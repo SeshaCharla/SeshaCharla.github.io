@@ -1,0 +1,63 @@
+<header class="site-header">
+  <div class="site-container header-inner">
+    <a class="site-brand" href="{{ '/' | relative_url }}">
+      <span class="brand-mark" aria-hidden="true">SC</span>
+      <span class="brand-text">
+        <span class="brand-name">{{ site.title | escape }}</span>
+        <span class="brand-sub">Robotics &amp; Control</span>
+      </span>
+    </a>
+
+    <div class="header-actions">
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="nav-link{% if page.url == '/' %} is-active{% endif %}" href="{{ '/' | relative_url }}">Home</a>
+        {%- for path in site.header_pages -%}
+          {%- assign nav_page = site.pages | where: "path", path | first -%}
+          {%- if nav_page -%}
+            {%- assign label = nav_page.nav_title | default: nav_page.title -%}
+            {%- assign is_active = false -%}
+            {%- if nav_page.permalink == '/projects/' and page.url contains '/projects' -%}
+              {%- assign is_active = true -%}
+            {%- elsif nav_page.permalink == '/research/' and page.url contains '/research' -%}
+              {%- assign is_active = true -%}
+            {%- elsif page.url == nav_page.url -%}
+              {%- assign is_active = true -%}
+            {%- endif -%}
+            <a class="nav-link{% if is_active %} is-active{% endif %}" href="{{ nav_page.url | relative_url }}">{{ label | escape }}</a>
+          {%- endif -%}
+        {%- endfor -%}
+      </nav>
+
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Toggle color theme" title="Toggle color theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+
+      <button class="nav-toggle" type="button" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+    <div class="site-container mobile-nav-inner">
+      <a class="nav-link{% if page.url == '/' %} is-active{% endif %}" href="{{ '/' | relative_url }}">Home</a>
+      {%- for path in site.header_pages -%}
+        {%- assign nav_page = site.pages | where: "path", path | first -%}
+        {%- if nav_page -%}
+          {%- assign label = nav_page.nav_title | default: nav_page.title -%}
+          <a class="nav-link" href="{{ nav_page.url | relative_url }}">{{ label | escape }}</a>
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+  </nav>
+</header>

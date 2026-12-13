@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
+  {%- include head.html -%}
+  <body>
+    {%- include header.html -%}
+
+    <main class="page-content" aria-label="Content">
+      {{ content }}
+    </main>
+
+    {%- include footer.html -%}
+
+    <script>
+      (function () {
+        var themeBtn = document.getElementById('theme-toggle');
+        if (themeBtn) {
+          themeBtn.addEventListener('click', function () {
+            var root = document.documentElement;
+            var isDark = root.getAttribute('data-theme') === 'dark';
+            var next = isDark ? 'light' : 'dark';
+            if (next === 'dark') {
+              root.setAttribute('data-theme', 'dark');
+            } else {
+              root.removeAttribute('data-theme');
+            }
+            try {
+              localStorage.setItem('theme', next);
+            } catch (e) {}
+          });
+        }
+
+        var navBtn = document.getElementById('nav-toggle');
+        var mobileNav = document.getElementById('mobile-nav');
+        if (navBtn && mobileNav) {
+          navBtn.addEventListener('click', function () {
+            var expanded = navBtn.getAttribute('aria-expanded') === 'true';
+            navBtn.setAttribute('aria-expanded', String(!expanded));
+            mobileNav.hidden = expanded;
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>

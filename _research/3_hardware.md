@@ -1,30 +1,34 @@
 ---
 layout: page
-title: "Control of electro-mechanical systems using NI-MyRIO and STM-32"
-summary: "TA/instructor for lab courses on implementing control and estimtion algorithms in C, assembly (ARM) and LabView."
-image: "/assets/TA/refrig_sys.png"  # Add a relevant image if available
+title: "Control of Electromechanical Systems Using NI-myRIO and STM32"
+summary: "TA and lab instructor for courses on implementing real-time control and estimation algorithms in C, ARM Assembly, and LabVIEW."
+image: "/assets/TA/refrig_sys.png"
 permalink: /research/hardware/
 ---
 
-<img src="/assets/TA/refrig_sys.png" width="700">
+<img src="/assets/TA/refrig_sys.png" alt="Refrigeration system hardware setup for ME 586">
 
-Taught C, Assembly, and LabView programming for closed-loop control of mechanical systems:
-- Inverted pendulum,
-- DC motors with Position Encoders
+Taught C, ARM Assembly, and LabVIEW programming for closed-loop control of physical electromechanical systems:
+- Inverted pendulum
+- DC motors with position encoders
 - Thermal systems
-- HVAC Systems
-- Refrigeration Systems
-
+- HVAC systems
+- Refrigeration systems
 
 ### Course Development
-- Developed coursework on parameter estimation & robust control for a refrigeration system (for Microprocessor and Electromechanical Systems Course (ME 586)) using STM32 Discovery board.
+- Developed new laboratory coursework on parameter estimation and robust control for a refrigeration system (Microprocessor and Electromechanical Systems Course, ME 586) using an STM32 Discovery board.
 
 ### Skills
-- C
-- ARM Assembly
-- LabView (FPGA)
-- Software Debugging
-- Controller and Estimators Implementations
+- C and ARM Assembly
+- LabVIEW (Real-Time &amp; FPGA)
+- Embedded Software Debugging
+- Real-Time Controller and Estimator Implementation
 
 ### Course Development Report
-<iframe src="/assets/TA/refrig_ctrl.pdf" width="600px" height="400px"></iframe>
+<div class="pdf-toolbar">
+  <a class="btn btn-primary" href="/assets/TA/refrig_ctrl.pdf" download>Download Report (PDF)</a>
+  <a class="btn btn-secondary" href="/assets/TA/refrig_ctrl.pdf" target="_blank" rel="noopener noreferrer">Open in New Tab &nearr;</a>
+</div>
+<div class="pdf-frame-wrap">
+  <iframe src="/assets/TA/refrig_ctrl.pdf" title="ME 586 Refrigeration Control Course Development Report"></iframe>
+</div>

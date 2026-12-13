@@ -1,0 +1,249 @@
+---
+layout: default
+---
+<section class="hero-section">
+  <div class="site-container">
+    <div class="hero-card">
+      <div class="hero-eyebrow">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>{{ page.hero_eyebrow | default: site.role }}</span>
+      </div>
+
+      <h1 class="hero-title">{{ site.title | escape }}</h1>
+
+      <p class="hero-lead">
+        {{ page.hero_lead | default: site.description }}
+      </p>
+
+      {%- assign trimmed_content = content | strip -%}
+      {%- if trimmed_content != "" -%}
+      <div class="hero-bio">
+        {{ content }}
+      </div>
+      {%- endif -%}
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="{{ '/resume/' | relative_url }}">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+          <span>View Resume</span>
+        </a>
+        <a class="btn btn-secondary" href="{{ '/projects/' | relative_url }}">
+          <span>Explore Experience</span>
+        </a>
+        {%- if site.linkedin_username -%}
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/{{ site.linkedin_username | uri_escape }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        {%- endif -%}
+        {%- if site.github_username -%}
+        <a class="btn btn-ghost" href="https://github.com/{{ site.github_username | uri_escape }}" target="_blank" rel="noopener noreferrer">GitHub</a>
+        {%- endif -%}
+        {%- if site.scholar_url -%}
+        <a class="btn btn-ghost" href="{{ site.scholar_url }}" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+        {%- endif -%}
+        {%- if site.email -%}
+        <a class="btn btn-ghost" href="mailto:{{ site.email }}">Email</a>
+        {%- endif -%}
+      </div>
+    </div>
+
+    <div class="highlights-grid" aria-label="Career highlights">
+      <div class="highlight-item">
+        <div class="highlight-label">Intuitive Surgical</div>
+        <div class="highlight-value">Endoluminal Robotics &amp; DV5</div>
+        <div class="highlight-sub">Feature ownership (architecture to DFMEA), STM32 control &amp; haptics fault diagnostics</div>
+      </div>
+      <div class="highlight-item">
+        <div class="highlight-label">Purdue University</div>
+        <div class="highlight-value">Ph.D., Mechanical Engineering</div>
+        <div class="highlight-sub">On-board diagnostics, convex optimization &amp; nonlinear adaptive robust control (May 2026)</div>
+      </div>
+      <div class="highlight-item">
+        <div class="highlight-label">ISRO</div>
+        <div class="highlight-value">15 Flight Satellites</div>
+        <div class="highlight-sub">Thermal instrumentation, Python SCADA &amp; Chandrayaan-2 (orbiter, lander, rover)</div>
+      </div>
+      <div class="highlight-item">
+        <div class="highlight-label">Virgin Hyperloop &amp; SC</div>
+        <div class="highlight-value">Levitation &amp; Vision Estimation</div>
+        <div class="highlight-sub">MIMO guidance robust stability &amp; C++/OpenCV autoregressive estimation</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="home-section">
+  <div class="site-container">
+    <div class="section-header">
+      <div>
+        <span class="eyebrow">Industry</span>
+        <h2 class="section-title">Work Experience</h2>
+      </div>
+      <a class="section-link" href="{{ '/projects/' | relative_url }}">View all &rarr;</a>
+    </div>
+
+    <div class="cards-grid">
+      {%- assign sorted_projects = site.projects | sort: "order" -%}
+      {%- for project in sorted_projects -%}
+      <article class="card">
+        {%- if project.image -%}
+        <a class="card-media" href="{{ project.url | relative_url }}">
+          <img src="{{ project.image | relative_url }}" alt="{{ project.title | escape }}" loading="lazy">
+        </a>
+        {%- endif -%}
+        <div class="card-body">
+          {%- if project.date_range or project.start_date or project.location -%}
+          <div class="card-meta">
+            {%- if project.date_range -%}
+            <span>{{ project.date_range | escape }}</span>
+            {%- elsif project.start_date -%}
+            <span>{{ project.start_date | date: "%b %Y" }}{% if project.end_date %} &ndash; {{ project.end_date | date: "%b %Y" }}{% endif %}</span>
+            {%- endif -%}
+            {%- if project.location -%}
+            <span>&middot; {{ project.location | escape }}</span>
+            {%- endif -%}
+          </div>
+          {%- endif -%}
+          <h3 class="card-title">
+            <a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a>
+          </h3>
+          {%- if project.summary -%}
+          <p class="card-summary">{{ project.summary | escape }}</p>
+          {%- endif -%}
+          <a class="card-cta" href="{{ project.url | relative_url }}">Read case study &rarr;</a>
+        </div>
+      </article>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+<section class="home-section home-section-alt">
+  <div class="site-container">
+    <div class="section-header">
+      <div>
+        <span class="eyebrow">Publications &amp; Labs</span>
+        <h2 class="section-title">Selected R&amp;D &amp; Academic Research</h2>
+      </div>
+      <div class="section-actions">
+        {%- if site.scholar_url -%}
+        <a class="section-link" href="{{ site.scholar_url }}" target="_blank" rel="noopener noreferrer">Google Scholar &nearr;</a>
+        {%- endif -%}
+        <a class="section-link" href="{{ '/research/' | relative_url }}">View all &rarr;</a>
+      </div>
+    </div>
+
+    <div class="cards-grid">
+      {%- for item in site.research -%}
+      <article class="card">
+        {%- if item.image -%}
+        <a class="card-media" href="{{ item.url | relative_url }}">
+          <img src="{{ item.image | relative_url }}" alt="{{ item.title | escape }}" loading="lazy">
+        </a>
+        {%- endif -%}
+        <div class="card-body">
+          <h3 class="card-title">
+            <a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a>
+          </h3>
+          {%- if item.summary -%}
+          <p class="card-summary">{{ item.summary | escape }}</p>
+          {%- endif -%}
+          <a class="card-cta" href="{{ item.url | relative_url }}">Explore research &rarr;</a>
+        </div>
+      </article>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+<section class="home-section">
+  <div class="site-container">
+    <div class="section-header">
+      <div>
+        <span class="eyebrow">Background</span>
+        <h2 class="section-title">Education</h2>
+      </div>
+    </div>
+
+    <div class="edu-grid">
+      <div class="skill-card">
+        <div class="highlight-label">May 2026 &middot; West Lafayette, IN</div>
+        <h3 class="skill-card-title">Ph.D. in Mechanical Engineering</h3>
+        <p class="edu-school">Purdue University</p>
+        <p class="edu-detail">Advisors: Prof. Bin Yao &amp; Prof. Peter H. Meckl &middot; Thesis: On-Board Diagnostics for Diesel Aftertreatment Systems</p>
+      </div>
+      <div class="skill-card">
+        <div class="highlight-label">2021 &middot; West Lafayette, IN</div>
+        <h3 class="skill-card-title">M.S. in Aeronautics &amp; Astronautics</h3>
+        <p class="edu-school">Purdue University</p>
+        <p class="edu-detail">Trajectory generation and control barrier functions via simplex chains under polytopic constraints</p>
+      </div>
+      <div class="skill-card">
+        <div class="highlight-label">2016 &middot; Thiruvananthapuram, India</div>
+        <h3 class="skill-card-title">B.Tech. in Aerospace Engineering</h3>
+        <p class="edu-school">Indian Institute of Space Science and Technology (IIST)</p>
+        <p class="edu-detail">Undergraduate foundation in aerospace dynamics, propulsion, and control systems</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="home-section home-section-alt">
+  <div class="site-container">
+    <div class="section-header">
+      <div>
+        <span class="eyebrow">Capabilities</span>
+        <h2 class="section-title">Technical Skills</h2>
+      </div>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h3 class="skill-card-title">Control &amp; Estimation</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Advanced Control Design</span>
+          <span class="skill-tag">Nonlinear Analysis</span>
+          <span class="skill-tag">Convex Optimization</span>
+          <span class="skill-tag">System Identification</span>
+          <span class="skill-tag">State Estimation &amp; Statistical Detection</span>
+          <span class="skill-tag">Signal Processing</span>
+          <span class="skill-tag">Motion Planning &amp; Inverse Kinematics</span>
+          <span class="skill-tag">Reinforcement Learning</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <h3 class="skill-card-title">Embedded &amp; Real-Time Systems</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">STM32 (C / C++)</span>
+          <span class="skill-tag">NI-RIO (FPGA &amp; Real-Time Module)</span>
+          <span class="skill-tag">Motor Control (FOC)</span>
+          <span class="skill-tag">Web Interfaces for Embedded Targets</span>
+          <span class="skill-tag">EPICS &amp; SCADA Systems</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <h3 class="skill-card-title">Programming Languages</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">C++</span>
+          <span class="skill-tag">C</span>
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">MATLAB &amp; Simulink</span>
+          <span class="skill-tag">LabVIEW</span>
+          <span class="skill-tag">LaTeX</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <h3 class="skill-card-title">Tools, Verification &amp; Platforms</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Hardware-in-the-Loop (HIL) Testing</span>
+          <span class="skill-tag">SIL Testing &amp; DFMEA</span>
+          <span class="skill-tag">Linux</span>
+          <span class="skill-tag">Git</span>
+          <span class="skill-tag">Bazel &amp; CMake</span>
+          <span class="skill-tag">OpenCV &amp; Docker</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

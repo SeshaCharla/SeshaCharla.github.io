@@ -1,0 +1,54 @@
+---
+layout: default
+---
+<article class="page-shell{% if page.wide %} collection-list{% endif %}">
+  <div class="site-container">
+    {%- if page.collection == 'projects' -%}
+      <a class="back-link" href="{{ '/projects/' | relative_url }}">&larr; Back to Professional Experience</a>
+    {%- elsif page.collection == 'research' -%}
+      <a class="back-link" href="{{ '/research/' | relative_url }}">&larr; Back to Academic Experience</a>
+    {%- endif -%}
+
+    {%- if page.title -%}
+    <header class="page-header">
+      {%- if page.collection == 'projects' -%}
+        <span class="eyebrow">Professional Experience</span>
+      {%- elsif page.collection == 'research' -%}
+        <span class="eyebrow">Academic Research</span>
+      {%- endif -%}
+
+      <h1 class="page-title">{{ page.title | escape }}</h1>
+
+      {%- if page.date_range or page.start_date or page.location -%}
+      <div class="meta-pills">
+        {%- if page.date_range -%}
+        <span class="meta-pill">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+          {{ page.date_range | escape }}
+        </span>
+        {%- elsif page.start_date -%}
+        <span class="meta-pill">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+          {{ page.start_date | date: "%B %Y" }}{% if page.end_date %} &ndash; {{ page.end_date | date: "%B %Y" }}{% endif %}
+        </span>
+        {%- endif -%}
+        {%- if page.location -%}
+        <span class="meta-pill">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          {{ page.location | escape }}
+        </span>
+        {%- endif -%}
+      </div>
+      {%- endif -%}
+
+      {%- if page.subtitle -%}
+      <p class="page-subtitle">{{ page.subtitle | escape }}</p>
+      {%- endif -%}
+    </header>
+    {%- endif -%}
+
+    <div class="prose-content post-content">
+      {{ content }}
+    </div>
+  </div>
+</article>
